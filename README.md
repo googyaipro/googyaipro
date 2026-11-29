@@ -21,7 +21,7 @@ I design and build **production-grade autonomous AI agent systems, high-load Tel
 
 - **Certified n8n Automation Specialist** -- **Zerocoder University** (Cert. #42810 / EN #44090, 75 academic hours, Final Project completed). Self-hosted n8n in Docker/Dokploy, AI/LLM nodes, RAG knowledge bases with document search, BPMN modeling, resilient scenarios (anti-duplicate, retries, rate limits), secure token management.
 - **Certified Vibe-Coding & Autonomous Agents Specialist** -- **Zerocoder University** (Cert. #37372 / EN #37398, 24 academic hours). Advanced AI-assisted development with Cursor, MCP (Model Context Protocol) servers, autonomous agent workflows & structured logging, Telegram Bot API, microservices deployment.
-- **Certified Cybersecurity Specialist 2.0** -- **Skillbox** (Cert. SKB0331655, 660 academic hours, Pentest Diploma). Linux administration & hardening, network security (TCP/IP, Wireshark, iptables), PostgreSQL security & encryption, SIEM Wazuh, OWASP Top 10, 152-\u0424\u0417 compliance.
+- **Certified Cybersecurity Specialist 2.0** -- **Skillbox** (Cert. SKB0331655, 660 academic hours, Pentest Diploma). Linux administration & hardening, network security (TCP/IP, Wireshark, iptables), PostgreSQL security & encryption, SIEM Wazuh, OWASP Top 10, 152-FZ compliance.
 
 ---
 
