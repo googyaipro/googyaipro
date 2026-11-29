@@ -1,4 +1,4 @@
-# Hi there, I'm Igor Kramarenko :wave:
+# Hi there, I'm Cyber Heart :wave:
 ### Senior AI Systems Architect | Automation & Full-Stack Engineer (DevSecOps)
 
 I design and ship **production AI agents, zero-hallucination RAG & Voice AI pipelines, resilient n8n automations, and modern web applications** with enterprise security and fault-tolerant architectures.
