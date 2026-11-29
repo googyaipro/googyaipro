@@ -1,47 +1,48 @@
-# Hi there, I'm Cyber Heart :wave:
-### Senior AI Systems Architect & Lead Automation Engineer (DevSecOps)
+# Hi there, I'm Igor Kramarenko :wave:
+### Senior AI Systems Architect | Automation & Full-Stack Engineer (DevSecOps)
 
-I design and build **production-grade autonomous AI agent systems, high-load Telegram Mini Apps, and resilient SaaS backends** with enterprise-grade security and zero-hallucination architectures.
+I design and ship **production AI agents, zero-hallucination RAG & Voice AI pipelines, resilient n8n automations, and modern web applications** with enterprise security and fault-tolerant architectures.
 
 ---
 
 ### :hammer_and_wrench: Tech Stack & Core Competencies
 
-- **AI & Autonomous Agents:** Google ADK, OpenAI API, Anthropic Claude, crewAI, LangGraph, MCP (Model Context Protocol), RAG Pipelines (pgvector).
-- **Backend & APIs:** Python 3.11+, FastAPI (async/await), Django, Celery, Redis, REST APIs, WebSockets.
-- **Workflow Orchestration & Low-Code:** n8n (Self-hosted, complex AI pipelines), Supabase (pgvector, Auth), Dokploy, NocoDB, BPMN process modeling.
-- **Frontend & Mobile UI:** Vue.js, React / Vite, WebGL Shaders (60 FPS real-time image processing), Telegram Mini Apps (TMA), Android WebView APK.
-- **Databases:** PostgreSQL (pgvector, partitioning, performance tuning), Redis, SQLite.
-- **DevSecOps & Infrastructure:** Docker, Docker Compose, Linux Hardening (Ubuntu/Debian), UFW, iptables, Fail2ban, CI/CD, 152-\u0424\u0417 Compliance, OWASP Top 10.
-- **Network & Tunneling:** Xray (VLESS-REALITY), AmneziaWG (DPI obfuscation), WireGuard.
+- **AI, RAG & Voice Agents:** Gemini 4 (Neon/Hydrogen/Carbon), Claude 5.5, GPT-6.2, Hermes Agent, Google ADK, MCP (Model Context Protocol), Qdrant, PostgreSQL (`pgvector`), Hybrid Search (BM25 + Dense), Evals (RAG Triad, WER), Realtime Voice (`faster-whisper`, Silero VAD, `Gemini 3.8 Live`), local `Ollama` / `vLLM`.
+- **Backend & APIs:** Python 3.12+ (FastAPI, Django, Pydantic v2, SQLAlchemy 2.0, `asyncio`, `pytest`), Celery, Redis, REST APIs, WebSockets.
+- **Workflow Automation & Integrations:** n8n (Self-hosted, Docker/Dokploy), Supabase, NocoDB, BPMN modeling, CRM/ERP APIs (Bitrix24, amoCRM, HubSpot, Google Apps Script).
+- **Frontend & Telegram Ecosystem:** React 19, TypeScript, Vite 6, Tailwind CSS v4, Vue.js, Telegram Bots & Mini Apps (TMA), WebGL Shaders.
+- **Databases & Security (DevSecOps):** PostgreSQL (RBAC, encryption, tuning), Redis, Docker / Docker Compose, GitHub Actions CI/CD, Linux Hardening (RHEL/Ubuntu/Debian), SIEM Wazuh, OWASP Top 10, 152-FL / GDPR.
+- **Networking & Infrastructure:** Nginx, Caddy, WireGuard, TCP/IP, iptables, UFW, Fail2ban, TLS/SSL.
 
 ---
 
 ### :mortar_board: Verified Certifications & Qualifications
 
-- **Certified n8n Automation Specialist** -- **Zerocoder University** (Cert. #42810 / EN #44090, 75 academic hours, Final Project completed). Self-hosted n8n in Docker/Dokploy, AI/LLM nodes, RAG knowledge bases with document search, BPMN modeling, resilient scenarios (anti-duplicate, retries, rate limits), secure token management.
-- **Certified Vibe-Coding & Autonomous Agents Specialist** -- **Zerocoder University** (Cert. #37372 / EN #37398, 24 academic hours). Advanced AI-assisted development with Cursor, MCP (Model Context Protocol) servers, autonomous agent workflows & structured logging, Telegram Bot API, microservices deployment.
-- **Certified Cybersecurity Specialist 2.0** -- **Skillbox** (Cert. SKB0331655, 660 academic hours, Pentest Diploma). Linux administration & hardening, network security (TCP/IP, Wireshark, iptables), PostgreSQL security & encryption, SIEM Wazuh, OWASP Top 10, 152-FZ compliance.
+- **Certified n8n Automation Specialist** -- **Zerocoder University** (Cert. #42810 / EN #44090, 75 academic hours, Final Project completed). Self-hosted n8n in Docker/Dokploy, AI/LLM nodes, RAG knowledge bases, BPMN modeling, idempotent & rate-limited pipelines.
+- **Certified Vibe-Coding & Autonomous Agents Specialist** -- **Zerocoder University** (Cert. #37372 / EN #37398, 24 academic hours). AI-assisted engineering, MCP servers, autonomous agent workflows, Telegram Bot API, microservices deployment.
+- **Certified Cybersecurity Specialist 2.0** -- **Skillbox** (Cert. SKB0331655, 660 academic hours, Pentest Diploma). Linux/network security, PostgreSQL hardening, Python security automation, SIEM Wazuh, OWASP Top 10, 152-FL compliance.
 
 ---
 
 ### :rocket: Featured Production Architectures
 
-- **[Beauty Care Platform](https://github.com/googyaipro/beauty_care)** -- Multi-agent booking & schedule calendar platform with client CRM, webhook pipelines, and data protection.
-- **[YouTube Analytics & Trend Engine](https://github.com/googyaipro/youtube_analitics_platform_v2)** -- Multi-tenant SaaS platform on FastAPI + PostgreSQL + Docker for viral scoring and automated Telegram reporting.
-- **[Blogger Agent MCP](https://github.com/googyaipro/blogger_agent)** -- Autonomous multi-agent pipeline for cross-platform trend intelligence and content analysis.
-- **[VCc03 SEO Multi-Agent](https://github.com/Mux0moR/VCc03)** -- Full-cycle technical SEO auditing & keyword research engine orchestrated with crewAI.
+- **[Universal AI Development Framework](https://github.com/Mux0moR/universal-ai-development)** -- AI-Native Engineering & Governance Framework (v1.4.x) enforcing CLI/CI security gates, GDPR/CCPA/152-FZ validators, idempotent payment ledger, and anti-jailbreak RAG bot blueprints.
+- **[OxyJet Pro Studio](https://github.com/Mux0moR/oxyjet_pro_studio)** -- Trilingual (EN/RU/KA) React 19 + TypeScript + Vite 6 + Tailwind v4 web platform with interactive USD estimator, GA4 Consent Mode v2, and serverless Google Apps Script + Telegram lead automation.
+- **[Beauty Care Platform](https://github.com/googyaipro/beauty_care)** -- Multimodal RAG assistant & multi-agent booking/CRM platform with sliding-window memory and webhook pipelines.
+- **[Blogger Agent MCP](https://github.com/googyaipro/blogger_agent)** -- Autonomous multi-agent pipeline for cross-platform trend intelligence and tool-calling content analysis.
+- **[YouTube Analytics & Trend Engine](https://github.com/googyaipro/youtube_analitics_platform_v2)** -- Multi-tenant SaaS platform (FastAPI + PostgreSQL + Docker) for viral scoring and automated Telegram reporting.
 
 ---
 
 ### :shield: Engineering Principles
-1. **Resilience & Idempotency:** Two-phase intent (`IN_FLIGHT` -> `COMMITTED`) and pre-flight reconciliation to prevent duplicate operations during network failures.
-2. **Zero-Hallucination Matrix:** Deterministic verification rules over raw LLM outputs for mission-critical industrial & financial workflows.
-3. **Turnkey Delivery:** All projects are delivered containerized in Docker, with complete test suites (`pytest`), admin manuals, and zero vendor lock-in.
+1. **Resilience & Idempotency:** Two-phase intent (`IN_FLIGHT` -> `COMMITTED`) and pre-flight reconciliation to guarantee zero duplicate actions across APIs and payments.
+2. **Zero-Hallucination Matrix:** Citation-grounded retrieval (`cosine >= 0.45`), deterministic guardrails, and human-in-the-loop checkpoints for business-critical workflows.
+3. **Turnkey Delivery:** Containerized Docker deployments, automated `pytest` coverage, clear architecture docs, and zero vendor lock-in.
 
 ---
 
 ### :mailbox: Connect with Me
-- **Telegram:** [@CyberPope](https://t.me/CyberPope)
+- **Telegram:** [@googyaipro](https://t.me/googyaipro)
 - **E-mail:** [googyaipro@gmail.com](mailto:googyaipro@gmail.com)
-- **Status:** Available for architectural consulting, enterprise AI bot development, and turnkey SaaS projects.
+- **Engineering Lab:** [@Mux0moR](https://github.com/Mux0moR)
+- **Focus:** AI/NLP Systems Engineering, n8n/API Automation, Full-Stack Python/React & DevSecOps.
