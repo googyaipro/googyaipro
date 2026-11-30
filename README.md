@@ -1,4 +1,4 @@
-# Hi there, I'm Cyber Heart :wave:
+# Hi there, I'm Igor Kramarenko :wave:
 ### Senior AI Systems Architect | Automation & Full-Stack Engineer (DevSecOps)
 
 I design and ship **production AI agents, zero-hallucination RAG & Voice AI pipelines, resilient n8n automations, and modern web applications** with enterprise security and fault-tolerant architectures.
@@ -11,7 +11,7 @@ I design and ship **production AI agents, zero-hallucination RAG & Voice AI pipe
 - **Backend & APIs:** Python 3.12+ (FastAPI, Django, Pydantic v2, SQLAlchemy 2.0, `asyncio`, `pytest`), Celery, Redis, REST APIs, WebSockets.
 - **Workflow Automation & Integrations:** n8n (Self-hosted, Docker/Dokploy), Supabase, NocoDB, BPMN modeling, CRM/ERP APIs (Bitrix24, amoCRM, HubSpot, Google Apps Script).
 - **Frontend & Telegram Ecosystem:** React 19, TypeScript, Vite 6, Tailwind CSS v4, Vue.js, Telegram Bots & Mini Apps (TMA), WebGL Shaders.
-- **Databases & Security (DevSecOps):** PostgreSQL (RBAC, encryption, tuning), Redis, Docker / Docker Compose, GitHub Actions CI/CD, Linux Hardening (RHEL/Ubuntu/Debian), SIEM Wazuh, OWASP Top 10, 152-FL / GDPR.
+- **Databases & Security (DevSecOps):** PostgreSQL (RBAC, encryption, tuning), Redis, Docker / Docker Compose, GitHub Actions CI/CD, Linux Hardening (RHEL/Ubuntu/Debian), SIEM Wazuh, OWASP Top 10, 152-FZ / GDPR.
 - **Networking & Infrastructure:** Nginx, Caddy, WireGuard, TCP/IP, iptables, UFW, Fail2ban, TLS/SSL.
 
 ---
@@ -20,12 +20,13 @@ I design and ship **production AI agents, zero-hallucination RAG & Voice AI pipe
 
 - **Certified n8n Automation Specialist** -- **Zerocoder University** (Cert. #42810 / EN #44090, 75 academic hours, Final Project completed). Self-hosted n8n in Docker/Dokploy, AI/LLM nodes, RAG knowledge bases, BPMN modeling, idempotent & rate-limited pipelines.
 - **Certified Vibe-Coding & Autonomous Agents Specialist** -- **Zerocoder University** (Cert. #37372 / EN #37398, 24 academic hours). AI-assisted engineering, MCP servers, autonomous agent workflows, Telegram Bot API, microservices deployment.
-- **Certified Cybersecurity Specialist 2.0** -- **Skillbox** (Cert. SKB0331655, 660 academic hours, Pentest Diploma). Linux/network security, PostgreSQL hardening, Python security automation, SIEM Wazuh, OWASP Top 10, 152-FL compliance.
+- **Certified Cybersecurity Specialist 2.0** -- **Skillbox** (Cert. SKB0331655, 660 academic hours, Pentest Diploma). Linux/network security, PostgreSQL hardening, Python security automation, SIEM Wazuh, OWASP Top 10, 152-FZ compliance.
 
 ---
 
 ### :rocket: Featured Production Architectures
 
+- **[CyberPulse SIEM](https://github.com/googyaipro/cyberplus-siem)** -- Cloud-Native Big Data SIEM & Multilingual AI SOC Analyst (EN/FI/RU/KA) using PostgreSQL 16 SQL Pushdown ELT, Triple-Feed Threat Intel (Spamhaus DQS, AbuseIPDB, Blocklist.de), Gemini 4, and full CI/DevSecOps security gates.
 - **[Universal AI Development Framework](https://github.com/Mux0moR/universal-ai-development)** -- AI-Native Engineering & Governance Framework (v1.4.x) enforcing CLI/CI security gates, GDPR/CCPA/152-FZ validators, idempotent payment ledger, and anti-jailbreak RAG bot blueprints.
 - **[OxyJet Pro Studio](https://github.com/Mux0moR/oxyjet_pro_studio)** -- Trilingual (EN/RU/KA) React 19 + TypeScript + Vite 6 + Tailwind v4 web platform with interactive USD estimator, GA4 Consent Mode v2, and serverless Google Apps Script + Telegram lead automation.
 - **[Beauty Care Platform](https://github.com/googyaipro/beauty_care)** -- Multimodal RAG assistant & multi-agent booking/CRM platform with sliding-window memory and webhook pipelines.
